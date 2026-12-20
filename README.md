@@ -2,7 +2,7 @@
 
 # SOUNDMax V6 - Lux in Tenebris
 
-A fan skin for AIMP 5.40 on Windows featuring the artwork of Imperial Circus Dead Decadence and Vermillion-D Alice Syndrome. Try maximizing MOGARI to see the full seated figure from 殯.
+A fan skin for AIMP 5.40 on Windows featuring the artwork of Imperial Circus Dead Decadence and Vermillion-D Alice Syndrome.
 
 **[Download skin](https://github.com/er1nz/AIMP-Lux-in-Tenebris/releases/latest)** · **[Full gallery](GALLERY.md)**
 
