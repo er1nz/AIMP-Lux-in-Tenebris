@@ -1,0 +1,28 @@
+# Local test environment, desktop automation state and profile backups
+.lab/
+.omx/
+.desktop/
+__pycache__/
+*.py[cod]
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Release binaries and large Skin Editor project (attached to GitHub Releases)
+release/*.acs5
+release/*.zip
+source/*.acs5
+source/*.acs5proj
+
+# Keep markdown source notes from references/, ignore raw artwork and base projects
+references/*
+!references/Art/
+references/Art/*
+!references/Art/SOURCES.md
+!references/NewArt/
+references/NewArt/*
+!references/NewArt/SOURCES.md
+!references/Desonime/
+references/Desonime/*
+!references/Desonime/README.md
+!references/Desonime/RESEARCH.md
