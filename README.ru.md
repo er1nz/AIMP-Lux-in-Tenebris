@@ -2,7 +2,7 @@
 
 # SOUNDMax V6 - Lux in Tenebris
 
-Скин для AIMP 5.40 на Windows с иллюстрациями Imperial Circus Dead Decadence и Vermillion-D Alice Syndrome. В MOGARI разверни окно, чтобы увидеть всю композицию с обложки 殯.
+Скин для AIMP 5.40 на Windows с иллюстрациями Imperial Circus Dead Decadence и Vermillion-D Alice Syndrome.
 
 **[Скачать скин](https://github.com/er1nz/AIMP-Lux-in-Tenebris/releases/latest)** · **[Все скриншоты](GALLERY.md)**
 
