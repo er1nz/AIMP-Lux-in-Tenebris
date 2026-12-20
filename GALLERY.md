@@ -120,7 +120,7 @@ ICDD · [殯](https://ototoy.jp/_/default/p/1241040)
 
 | Now playing / Сейчас играет | Idle / Без трека |
 | :---: | :---: |
-| [![Now playing / Сейчас играет](screenshots/ui-alt.png)](screenshots/ui-alt.png) | [![Idle / Без трека](screenshots/no-cover.png)](screenshots/no-cover.png) |
+| [![Now playing / Сейчас играет](screenshots/ui-alt.png)](screenshots/ui-alt.png) | [![Idle / Без трека](screenshots/No-Cover.png)](screenshots/No-Cover.png) |
 
 | Mini 1 | Mini 2 |
 | :---: | :---: |
@@ -138,15 +138,15 @@ ICDD · [殯](https://ototoy.jp/_/default/p/1241040)
 
 | General / Общие | Now playing / Сейчас играет |
 | :---: | :---: |
-| [![General / Общие](screenshots/settings-general.png)](screenshots/settings-general.png) | [![Now playing / Сейчас играет](screenshots/settings-now-playing.png)](screenshots/settings-now-playing.png) |
+| [![General / Общие](screenshots/Settings-General.png)](screenshots/Settings-General.png) | [![Now playing / Сейчас играет](screenshots/Settings-Now-Playing.png)](screenshots/Settings-Now-Playing.png) |
 
 | Playlist / Плейлист | Library / Фонотека |
 | :---: | :---: |
-| [![Playlist / Плейлист](screenshots/settings-playlist.png)](screenshots/settings-playlist.png) | [![Library / Фонотека](screenshots/settings-library.png)](screenshots/settings-library.png) |
+| [![Playlist / Плейлист](screenshots/Settings-Playlist.png)](screenshots/Settings-Playlist.png) | [![Library / Фонотека](screenshots/Settings-Library.png)](screenshots/Settings-Library.png) |
 
 | Equalizer / Эквалайзер | Artwork / Оформление |
 | :---: | :---: |
-| [![Equalizer / Эквалайзер](screenshots/settings-equalizer.png)](screenshots/settings-equalizer.png) | [![Artwork / Оформление](screenshots/settings-artwork.png)](screenshots/settings-artwork.png) |
+| [![Equalizer / Эквалайзер](screenshots/Settings-Equalizer.png)](screenshots/Settings-Equalizer.png) | [![Artwork / Оформление](screenshots/settings-artwork.png)](screenshots/settings-artwork.png) |
 
 [![About / О скине](screenshots/settings-about.png)](screenshots/settings-about.png)
 
