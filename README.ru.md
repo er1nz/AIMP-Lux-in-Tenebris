@@ -28,3 +28,5 @@
 | [BLUE FLAMES](GALLERY.md#scene-4) | VDAS · [妍麗たる讃仰は悲啼喘ぎし蒼焔に炙られ](https://vdas.weebly.com/discography.html) |
 
 Скин от er1nz на основе SoundMax от Desonime и адаптации V2 от Turokirill. Иллюстрации - Rib:y(uhki). [Авторы](CREDITS.md)
+
+Оформление er1nz можно распространять и изменять по [CC BY 4.0](LICENSE). Укажите er1nz как автора и отметьте свои изменения. Лицензия не распространяется на чужие иллюстрации и основу SoundMax.

@@ -1,0 +1,8 @@
+﻿SOUNDMax V6 - Lux in Tenebris
+AIMP 5.40 for Windows
+
+1. If you downloaded the ZIP file, extract it first.
+2. Double-click the .acs5 file.
+3. In AIMP, go to Settings → Interface → Skins, select Lux in Tenebris and click Apply.
+
+If the file doesn't open, click Install in the Skins section and select the .acs5 file.

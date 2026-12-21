@@ -28,3 +28,5 @@ Double-click the `.acs5` file and apply the skin in AIMP. To switch scenes, go t
 | [BLUE FLAMES](GALLERY.md#scene-4) | VDAS · [妍麗たる讃仰は悲啼喘ぎし蒼焔に炙られ](https://vdas.weebly.com/discography.html) |
 
 Skin by er1nz, based on SoundMax by Desonime and Turokirill’s V2 adaptation. Artwork by Rib:y(uhki). [Credits](CREDITS.md)
+
+You can share and adapt the original design by er1nz under [CC BY 4.0](LICENSE). Credit er1nz and note any changes. Third-party artwork and the SoundMax base are excluded.
