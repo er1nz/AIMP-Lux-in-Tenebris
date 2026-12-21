@@ -1,6 +1,6 @@
 # SOUNDMax V6 - Lux in Tenebris
 
-Adapted SoundMax for AIMP 5.40 with eight scenes using album artwork by **Rib:y(uhki)** (リブユウキ, L.G.C.). Each scene title links to a screenshot. The Japanese titles link to the original releases.
+Customized SoundMax for AIMP 5.40 with eight scenes using album artwork by **Rib:y(uhki)** (リブユウキ, L.G.C.). Each scene title links to a screenshot. The Japanese titles link to the original releases.
 
 ## Imperial Circus Dead Decadence
 
