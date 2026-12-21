@@ -38,7 +38,7 @@ The figure and portrait come from a 600 × 418 scan of the 2010 EP cover. The ru
 
 [殯――死へ耽る想いは戮辱すら喰らい、彼方の生を愛する為に命を讃える――。](https://ototoy.jp/_/default/p/1241040)
 
-When you maximize the player, the [album cover for 殯](https://music.apple.com/jp/album/1624329809) appears on the right. The smaller window and media library use separate images of the face and landscape. Their original sources remain unconfirmed, presumably Rib:y(uhki). Took from [genius.com](https://genius.com/albums/Imperial-circus-dead-decadence/Mogarishi-e-fukeru-omoi-wa-rikujoku-sura-kurai-kanata-no-sei-wo-aisuru-tame-ni-inochi-wo-tataeru).
+When you maximize the player, the [album cover for 殯](https://music.apple.com/jp/album/1624329809) appears on the right. The smaller window and media library use separate images of the face and landscape. Their original sources remain unconfirmed, presumably **Rib:y(uhki)**. Took from [genius.com](https://genius.com/albums/Imperial-circus-dead-decadence/Mogarishi-e-fukeru-omoi-wa-rikujoku-sura-kurai-kanata-no-sei-wo-aisuru-tame-ni-inochi-wo-tataeru).
 
 ## Vermilion-D Alice Syndrome
 
@@ -46,13 +46,13 @@ When you maximize the player, the [album cover for 殯](https://music.apple.com/
 
 [嚮導する聖女は屍骸の椅子で奇蹟を謳う](https://vdas.weebly.com/discography.html)
 
-The red-haired woman and the throne appear on the cover of the first EP (VDEP-0001). The scene and mini player portrait use a 1366 × 768 panoramic version. Artwork from *Rib:y(uhki)'s* [Pixiv Page](https://www.pixiv.net/en/users/12462). In 2018, the band reworked the EP and released it as [gloria](https://vdas.weebly.com/vdep0001r.html).
+The red-haired woman and the throne appear on the cover of the first EP (VDEP-0001). The scene and mini player portrait use a 1366 × 768 panoramic version. Artwork from **Rib:y(uhki)'s** [Pixiv Page](https://www.pixiv.net/en/users/12462). In 2018, the band reworked the EP and released it as [gloria](https://vdas.weebly.com/vdep0001r.html).
 
 ### [BLUE FLAMES](https://github.com/er1nz/AIMP-Lux-in-Tenebris/blob/main/GALLERY.md#scene-4)
 
 [妍麗たる讃仰は悲啼喘ぎし蒼焔に炙られ](https://vdas.weebly.com/discography.html)
 
-The upside-down figure, moon and weapons appear on the cover of the second EP (VDEP-0002). The scene and portrait use a 1200 × 675 panoramic version. Artwork from *Rib:y(uhki)'s* [Pixiv Page].
+The upside-down figure, moon and weapons appear on the cover of the second EP (VDEP-0002). The scene and portrait use a 1200 × 675 panoramic version. Artwork from **Rib:y(uhki)'s** [Pixiv Page].
 
 ## Backgrounds and logos
 
