@@ -8,7 +8,7 @@
 
 [狂おしく咲いた凄惨な骸は奏で、愛おしく裂いた少女は聖餐の詞を謳う。](https://imperialcircusdeaddecadence.bandcamp.com/album/-)
 
-The scene and portrait use a version of the 2011 album cover without lettering. To fill a widescreen display, er1nz extended the ribs on the left using pieces of the same illustration.
+The scene and portrait use a version of the 2011 album cover without lettering. To fill a widescreen display, I extended the ribs on the left using pieces of the same illustration.
 
 ### [RESENTIMENT](https://github.com/er1nz/AIMP-Lux-in-Tenebris/blob/main/GALLERY.md#scene-2)
 
@@ -20,7 +20,7 @@ The portrait and foreground figure come from the cover on Bandcamp. The arches b
 
 [黝堊の祈り - Anima immortalis est.](https://ototoy.jp/_/default/p/3269708)
 
-The portrait and part of the wing come from the [single cover](https://music.apple.com/jp/album/1857360437). The background and media library use a separate panoramic illustration of hands and wings. Its artist is unknown.
+The portrait and part of the wing come from the [single cover](https://music.apple.com/jp/album/1857360437). The background and media library use a separate panoramic illustration of hands and wings from [osu! original OWC 2025 storyboard](https://www.youtube.com/watch?v=d5b9JtprsV8).
 
 ### [Empire's Torch and the Girl's Flames](https://github.com/er1nz/AIMP-Lux-in-Tenebris/blob/main/GALLERY.md#scene-6)
 
@@ -32,13 +32,13 @@ The portrait, figure and background all come from the square cover on Bandcamp. 
 
 [廃した少女は、這い寄る混沌と邂逅す。](https://bgm.tv/subject/44107)
 
-The figure and portrait come from a 600 × 418 scan of the 2010 EP cover. The ruins in the background come from a booklet spread for Vermilion-D Alice Syndrome's second EP (VDEP-0002). For this scene, er1nz tinted them orange.
+The figure and portrait come from a 600 × 418 scan of the 2010 EP cover. The ruins in the background come from a booklet spread for Vermilion-D Alice Syndrome's second EP (VDEP-0002). For this scene, I tinted them orange.
 
 ### [MOGARI](https://github.com/er1nz/AIMP-Lux-in-Tenebris/blob/main/GALLERY.md#scene-8)
 
 [殯――死へ耽る想いは戮辱すら喰らい、彼方の生を愛する為に命を讃える――。](https://ototoy.jp/_/default/p/1241040)
 
-When you maximize the player, the [album cover for 殯](https://music.apple.com/jp/album/1624329809) appears on the right. The smaller window and media library use separate images of the face and landscape. Their original sources remain unconfirmed.
+When you maximize the player, the [album cover for 殯](https://music.apple.com/jp/album/1624329809) appears on the right. The smaller window and media library use separate images of the face and landscape. Their original sources remain unconfirmed, presumably Rib:y(uhki). Took from [genius.com](https://genius.com/albums/Imperial-circus-dead-decadence/Mogarishi-e-fukeru-omoi-wa-rikujoku-sura-kurai-kanata-no-sei-wo-aisuru-tame-ni-inochi-wo-tataeru).
 
 ## Vermilion-D Alice Syndrome
 
@@ -46,13 +46,13 @@ When you maximize the player, the [album cover for 殯](https://music.apple.com/
 
 [嚮導する聖女は屍骸の椅子で奇蹟を謳う](https://vdas.weebly.com/discography.html)
 
-The red-haired woman and the throne appear on the cover of the first EP (VDEP-0001). The scene and mini player portrait use a 1366 × 768 panoramic version. Its creator is unknown. In 2018, the band reworked the EP and released it as [gloria](https://vdas.weebly.com/vdep0001r.html).
+The red-haired woman and the throne appear on the cover of the first EP (VDEP-0001). The scene and mini player portrait use a 1366 × 768 panoramic version. Artwork from *Rib:y(uhki)'s* [Pixiv Page](https://www.pixiv.net/en/users/12462). In 2018, the band reworked the EP and released it as [gloria](https://vdas.weebly.com/vdep0001r.html).
 
 ### [BLUE FLAMES](https://github.com/er1nz/AIMP-Lux-in-Tenebris/blob/main/GALLERY.md#scene-4)
 
 [妍麗たる讃仰は悲啼喘ぎし蒼焔に炙られ](https://vdas.weebly.com/discography.html)
 
-The upside-down figure, moon and weapons appear on the cover of the second EP (VDEP-0002). The scene and portrait use a 1200 × 675 panoramic version. Its creator is unknown.
+The upside-down figure, moon and weapons appear on the cover of the second EP (VDEP-0002). The scene and portrait use a 1200 × 675 panoramic version. Artwork from *Rib:y(uhki)'s* [Pixiv Page].
 
 ## Backgrounds and logos
 
