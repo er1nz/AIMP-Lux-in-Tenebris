@@ -38,7 +38,7 @@ The figure and portrait come from a 600 × 418 scan of the 2010 EP cover. The ru
 
 [殯――死へ耽る想いは戮辱すら喰らい、彼方の生を愛する為に命を讃える――。](https://ototoy.jp/_/default/p/1241040)
 
-When you maximize the player, the [album cover for 殯](https://music.apple.com/jp/album/1624329809) appears on the right. The smaller window and media library use separate images of the face and landscape. Their original sources remain unconfirmed, presumably **Rib:y(uhki)**. Took from [genius.com](https://genius.com/albums/Imperial-circus-dead-decadence/Mogarishi-e-fukeru-omoi-wa-rikujoku-sura-kurai-kanata-no-sei-wo-aisuru-tame-ni-inochi-wo-tataeru).
+The [album cover for 殯](https://music.apple.com/jp/album/1624329809) fills the right side of the maximized player. For the portrait and landscape, I used crops from [Genius](https://genius.com/albums/Imperial-circus-dead-decadence/Mogarishi-e-fukeru-omoi-wa-rikujoku-sura-kurai-kanata-no-sei-wo-aisuru-tame-ni-inochi-wo-tataeru). You can see both illustrations by **Rib:y(uhki)** separately on [ICDD's official album page](https://icddecadence.com/3rdalbum/).
 
 ## Vermilion-D Alice Syndrome
 
