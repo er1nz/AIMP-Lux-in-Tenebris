@@ -52,7 +52,7 @@ The red-haired woman and the throne appear on the cover of the first EP (VDEP-00
 
 [妍麗たる讃仰は悲啼喘ぎし蒼焔に炙られ](https://vdas.weebly.com/discography.html)
 
-The upside-down figure, moon and weapons appear on the cover of the second EP (VDEP-0002). The scene and portrait use a 1200 × 675 panoramic version. Artwork from **Rib:y(uhki)'s** [Pixiv Page].
+The upside-down figure, moon and weapons appear on the cover of the second EP (VDEP-0002). The scene and portrait use a 1200 × 675 panoramic version. Artwork from **Rib:y(uhki)'s** [Pixiv Page](https://www.pixiv.net/en/users/12462).
 
 ## Backgrounds and logos
 
